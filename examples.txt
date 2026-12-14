@@ -1,0 +1,10 @@
+>>> from agent import *
+>>> a = Agent({"KB1": ("export invoice", "Open Billing and select Export."), "KB2": ("export contacts", "Open Contacts and select Export.")})
+>>> a.draft("Export invoice!")
+{'route': 'review', 'article': 'KB1', 'reply': 'Open Billing and select Export.'}
+>>> a.draft("export")
+{'route': 'human', 'reason': 'ambiguous'}
+>>> a.draft("change timezone")
+{'route': 'human', 'reason': 'low similarity'}
+>>> Agent({}).draft("")
+{'route': 'human', 'reason': 'low similarity'}
