@@ -1,0 +1,7 @@
+{
+  "KB-101": ["export invoice billing download", "Open Billing, select the invoice and choose Export."],
+  "KB-102": ["export contacts csv", "Open Contacts and choose Export CSV."],
+  "KB-103": ["change timezone preferences", "Choose a time zone under Profile > Preferences."],
+  "KB-104": ["update email notifications", "Review notification settings in your profile."],
+  "KB-105": ["view order status tracking", "Open Orders and select the order to view its status."]
+}
